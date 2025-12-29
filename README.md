@@ -13,6 +13,33 @@ Este projeto foi desenvolvido como parte de um desafio técnico para a vaga de Q
 
 ---
 
+## Estrutura de Pastas
+
+O projeto utiliza uma arquitetura baseada em **BDD (Behavior Driven Development)**, organizada da seguinte forma:
+
+```text
+├── cypress
+│   ├── e2e
+│   │   ├── api               
+│   │   │   └── trello.feature
+│   │   └── features          
+│   │       ├── checkout.feature
+│   │       ├── login.feature
+│   │       └── product.feature
+│   ├── fixtures              
+│   │   ├── example.json
+│   │   └── user.json
+│   └── support            
+│       ├── step_definitions 
+│       ├── commands.js      
+│       └── e2e.js            
+├── .gitignore                
+├── cypress.config.js         
+├── package.json             
+└── README.md                 
+``` 
+
+
 ## Cenários Automatizados
 
 ### Testes Web – https://www.saucedemo.com/
