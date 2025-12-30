@@ -4,6 +4,14 @@ Este projeto foi desenvolvido como parte de um desafio técnico para a vaga de Q
 
 ---
 
+
+## Observações sobre o Ambiente de Testes
+
+Originalmente, o projeto previa a automação do site [Automation Exercise](https://www.automationexercise.com/). No entanto, devido a dificuldade com o login optei por utilizar o [Sauce Demo](https://www.saucedemo.com/) como aplicação alvo.
+
+---
+
+
 ## Tecnologias Utilizadas
 
 - **Cypress** – Framework de automação de testes E2E
