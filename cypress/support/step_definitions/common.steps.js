@@ -7,5 +7,4 @@ Given('que o usuário está logado', () => {
 
 Given('que o usuário acessa a página de login', () =>{
   cy.acessarPaginaLogin();
-  cy.loginValido();
 });

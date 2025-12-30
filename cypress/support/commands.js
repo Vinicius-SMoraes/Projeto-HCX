@@ -9,7 +9,6 @@ Cypress.Commands.add('loginValido', () => {
   cy.get('#password').type('secret_sauce');
   cy.get('#login-button').click();
 
-  cy.garantirPaginaDeProdutos();
 });
 // ---------------------------------------------------------------
 
